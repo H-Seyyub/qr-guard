@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+*.pyc
+QR_Guard_Report*.txt
